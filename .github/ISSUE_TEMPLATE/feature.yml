@@ -1,0 +1,16 @@
+name: 新機能・イベント・改善のリクエスト
+description: Echoes of God に追加してほしい古代ローマイベント、建築、エンディング、機能改善のご要望を送る
+title: "[要望] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **送信前のご注意**：投稿内容は GitHub 上で公開されます。個人情報は記載しないでください。
+  - type: textarea
+    id: request
+    attributes:
+      label: リクエスト・ご要望の内容
+      placeholder: 例：元老院の投票イベントを追加してほしい、新しい建築や職業を増やしてほしい、など
+    validations:
+      required: true

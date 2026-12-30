@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー — Echoes of God</title>
+  <meta name="description" content="iOS/iPadOSアプリ「Echoes of God（神の残響と古代ローマの民）」のプライバシーポリシー（日本語・英語）。開発者による個人データの収集・広告SDK・トラッキングは一切ありません。">
+  <link rel="canonical" href="https://ki-84.github.io/echoes-of-god-support/privacy/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="プライバシーポリシー — Echoes of God">
+  <meta property="og:description" content="Echoes of God のプライバシー保護方針。データ収集ゼロ・広告なし・オンデバイスAI処理・マイク/音声認識/写真保存権限の用途を明記しています。">
+  <meta property="og:url" content="https://ki-84.github.io/echoes-of-god-support/privacy/">
+  <meta property="og:image" content="https://ki-84.github.io/echoes-of-god-support/assets/images/og-image.jpg">
+  <meta name="theme-color" content="#100a06">
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;600;700&family=Shippori+Mincho:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../">
+        <img class="brand-icon" src="../assets/images/app-icon.png" alt="Echoes of God" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-title">ECHOES OF GOD</span>
+          <span class="brand-sub">神の残響と古代ローマの民</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="メインナビゲーション">
+        <a href="../#manifesto">宣戦布告</a>
+        <a href="../#trial">論理対話体験</a>
+        <a href="../support/">サポート</a>
+        <a href="./" aria-current="page">プライバシー</a>
+        <a href="../terms/">利用規約</a>
+        <a href="../sources/">クレジット</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-secondary btn-sm header-cta" href="../">トップへ戻る</a>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-label="メニューを開く">☰</button>
+      </div>
+    </div>
+    <div class="mobile-drawer" data-mobile-drawer>
+      <nav aria-label="モバイルナビゲーション">
+        <a href="../">トップページ</a>
+        <a href="../support/">サポート・お問い合わせ</a>
+        <a href="./" aria-current="page">プライバシーポリシー</a>
+        <a href="../terms/">利用規約</a>
+        <a href="../sources/">音源・クレジット</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="doc-hero">
+    <div class="container">
+      <div class="imperial-eyebrow">PRIVACY POLICY ・ プライバシーポリシー</div>
+      <h1>プライバシーポリシー</h1>
+      <p class="doc-meta">最終改定日：2026年12月30日 ／ 開発・運営者：Nobuaki Kuwabara（ki-84）</p>
+      <div class="lang-jump">
+        <a class="btn btn-gold btn-sm" href="#ja">日本語版</a>
+        <a class="btn btn-secondary btn-sm" href="#en">English Version</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container doc-content">
+    <!-- JAPANESE -->
+    <div id="ja" style="display:grid; gap:24px;">
+      <section class="obsidian-tablet doc-card">
+        <h2>1. 基本方針（データ収集ゼロ宣言）</h2>
+        <p>iOS / iPadOS アプリ「Echoes of God（神の残響と古代ローマの民）」（以下「本アプリ」）は、ユーザーのプライバシー保護を最優先に設計されています。本アプリはアカウント登録・ログインを必要とせず、<strong>開発者は本アプリを通じてユーザーの個人情報、端末識別子、位置情報、対話内容、音声データ、利用履歴その他のデータを一切収集せず、開発者または第三者の外部サーバーへ送信しません。</strong></p>
+      </section>
+
+      <section class="papyrus-surface doc-card">
+        <h2>2. オンデバイスAI（Apple Intelligence）の処理について</h2>
+        <p>本アプリにおける市民との対話生成、市民の心の声・会話生成、宗派命名、建国叙事詩の生成には、Apple が提供するオンデバイスフレームワーク（<code>FoundationModels</code> / Apple Intelligence）または本アプリ内蔵のローカル・フォールバックエンジンを使用します。入力された対話テキストは端末内でのみ処理され、開発者の外部サーバーへ送信・保存されることはありません。</p>
+      </section>
+
+      <section class="papyrus-surface doc-card">
+        <h2>3. 端末の権限（マイク・音声認識・写真）の利用目的</h2>
+        <p>本アプリでは、ユーザーが任意で以下の機能を利用する場面に限って OS の権限許可を求めます。いずれも許可しなくても基本機能をご利用いただけます。</p>
+        <ul>
+          <li><strong>マイク（<code>NSMicrophoneUsageDescription</code>）および音声認識（<code>NSSpeechRecognitionUsageDescription</code>）：</strong>古代ローマの市民へ声で語りかけ、日本語テキストへ変換するためだけに使用します。録音音声をファイルとして保存したり、開発者サーバーへ送信したりすることは一切ありません。音声認識には Apple の <code>SFSpeechRecognizer</code> フレームワークを利用しており、端末のオンデバイス音声モデルが利用できない環境では Apple の音声認識サーバーで処理される場合があります。詳しくは <a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener">Apple のプライバシーポリシー</a> をご確認ください。</li>
+          <li><strong>写真ライブラリへの追加（<code>NSPhotoLibraryAddUsageDescription</code>）：</strong>エンディング到達時に生成される「建国認定証」の結果画像をユーザーの操作に応じて写真ライブラリへ保存する目的（書き込み専用）にのみ使用します。ユーザーの写真ライブラリ内の既存写真や動画を読み取ることはありません。</li>
+        </ul>
+      </section>
+
+      <section class="papyrus-surface doc-card">
+        <h2>4. 端末内に保存されるデータ</h2>
+        <p>本アプリは以下のゲーム進行データをお使いの端末内（アプリ専用ストレージおよび <code>UserDefaults</code>）にのみ保存します。</p>
+        <ul>
+          <li>建国中の都の状態（村名・市民・建築・歴史ログ・宗派・進行年数等のセーブデータ）</li>
+          <li>解放済みの歴史エンディング記録</li>
+          <li>サウンド設定等のアプリ環境設定</li>
+        </ul>
+        <p>これらのデータが端末外へ送信されることはなく、開発者が閲覧することもできません。アプリをアンインストールすると端末内のデータは削除されます。</p>
+      </section>
+
+      <section class="papyrus-surface doc-card">
+        <h2>5. 広告・解析SDK・アプリ内課金について</h2>
+        <ul>
+          <li>本アプリは第三者広告 SDK、行動追跡トラッカー（IDFA/ATT）、解析用 Cookie、外部アクセス解析ツールを一切組み込んでいません（<code>NSPrivacyTracking: false</code>）。</li>
+          <li>公開バージョン（v1.0）は完全無料で提供しており、課金決済情報の取得は行いません。将来アップデートで任意の拡張コンテンツ（アプリ内課金）を提供する場合も、決済処理はすべて Apple の App Store / StoreKit によって安全に処理され、開発者がクレジットカード番号等の決済情報を取得することはありません。</li>
+        </ul>
+      </section>
+
+      <section class="papyrus-surface doc-card">
+        <h2>6. お問い合わせ時に提供される情報・ポリシー変更</h2>
+        <p>サポート窓口として <a href="../support/">サポートページ</a> 経由の GitHub Issues をご利用いただく場合、投稿された情報は GitHub, Inc. のプライバシーポリシーおよび利用規約に従って公開・管理されます。お問い合わせの際は氏名・メールアドレス・電話番号などの個人情報を記載しないでください。</p>
+        <p>本ポリシーは法令改正や機能追加に応じて改定することがあります。重要な変更がある場合は本ページ上で公表します。</p>
+      </section>
+    </div>
+
+    <div class="roman-meander" aria-hidden="true"></div>
+
+    <!-- ENGLISH -->
+    <div id="en" lang="en" style="display:grid; gap:24px;">
+      <section class="obsidian-tablet doc-card">
+        <h2>Privacy Policy (English)</h2>
+        <p><strong>Effective Date:</strong> December 30, 2026 &nbsp;|&nbsp; <strong>Developer:</strong> Nobuaki Kuwabara (ki-84)</p>
+        <p><strong>Echoes of God</strong> ("the App") is an iOS/iPadOS historical AI simulation game designed with strict privacy by default. The App requires no account or sign-in. <strong>The developer does not collect, store, or transmit any personal data, device identifiers, location data, dialogue text, audio recordings, or usage analytics to any developer or third-party servers.</strong></p>
+      </section>
+
+      <section class="papyrus-surface doc-card">
+        <h2>1. On-Device AI Processing (Apple Intelligence)</h2>
+        <p>All citizen persuasion dialogues, inner thoughts, autonomous citizen conversations, sect naming, and founding epic narratives are generated locally using Apple's on-device <code>FoundationModels</code> (Apple Intelligence) framework or the App's built-in local rule-based fallback engine. Your text inputs never leave your device to any developer server.</p>
+
+        <h2>2. Optional Device Permissions</h2>
+        <ul>
+          <li><strong>Microphone &amp; Speech Recognition:</strong> Requested solely when you choose to speak to citizens by voice. Audio is converted to text using Apple's <code>SFSpeechRecognizer</code> and is never recorded, stored, or sent to developer servers. When an on-device speech model is not installed, Apple may process speech recognition under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>. You may use text input without granting voice permissions.</li>
+          <li><strong>Photo Library (Add Only):</strong> Requested solely when you tap "Save Image to Photos" to save your Founding Certificate result card. The App never reads your existing photos or videos.</li>
+        </ul>
+
+        <h2>3. Local Data Storage</h2>
+        <p>Saved worlds, unlocked endings, and audio preferences are stored exclusively on your device inside the App's local storage and <code>UserDefaults</code>. Uninstalling the App removes this local data.</p>
+
+        <h2>4. No Ads, No Tracking, and Future In-App Purchases</h2>
+        <p>The App contains zero advertising SDKs, zero analytics SDKs, and zero cross-app tracking technologies (<code>NSPrivacyTracking = false</code>). Version 1.0 is completely free with no in-app purchases. If optional in-app purchases are offered in future updates, all transactions will be processed exclusively by Apple via the App Store and StoreKit.</p>
+
+        <h2>5. Support Inquiries &amp; Updates</h2>
+        <p>Support inquiries submitted via GitHub Issues (linked from our <a href="../support/">Support page</a>) are public and governed by GitHub's Privacy Statement. Please do not include private personal information in public issues. We may update this policy as needed and post revisions on this page.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; 2026 Nobuaki Kuwabara (ki-84).</span>
+        <div class="footer-links">
+          <a href="../">トップ</a>
+          <a href="../support/">サポート</a>
+          <a href="../terms/">利用規約</a>
+          <a href="../sources/">音源・クレジット</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+name: 不具合報告・使い方のお問い合わせ
+description: Echoes of God の不具合、AI対話や表示の違和感、音声入力・操作方法などについて相談する
+title: "[サポート] "
+labels: ["support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **送信前のご注意**：このフォームの投稿内容と添付画像は GitHub 上で公開されます。氏名・メールアドレス・電話番号などの個人情報は記載しないでください。
+  - type: dropdown
+    id: category
+    attributes:
+      label: お問い合わせの分野（任意）
+      options:
+        - 1対1 論理対話・Apple Intelligence 応答
+        - マイク音声入力・音声認識
+        - マップ表示・市民の動き・建築・都市拡張
+        - 宗派・貧富格差・パクス・ロマーナ診断
+        - エンディング・ランク評価・建国認定証の画像保存／X共有
+        - BGM・効果音・ミュート
+        - セーブデータ・その他アプリ全体
+  - type: textarea
+    id: details
+    attributes:
+      label: お困りの内容
+      placeholder: どの画面・どの操作で何が起きたか、できるだけ具体的にご記入ください。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: ご利用の端末・OSバージョン（任意）
+      placeholder: 例：iPhone 16 Pro / iOS 26.0、iPad Air (M3) / iPadOS 26.0
+  - type: dropdown
+    id: apple_intelligence
+    attributes:
+      label: タイトル画面左上のAI表示（任意）
+      options:
+        - 分からない
+        - Apple Intelligence 稼働中（緑）
+        - 非対応ハードウェア／端末AI未有効／モデル準備中（オレンジ）
+  - type: input
+    id: app_version
+    attributes:
+      label: アプリのバージョン（任意）
+      placeholder: 例：1.0.0
